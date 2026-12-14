@@ -1,9 +1,9 @@
 {
   "name": "tc-plugin-architectureAudit",
-  "version": "0.1.0",
-  "description": "TowardsChange architecture audit in the style of the reference deliverable: interviews the user layer by layer on the existing architecture (compute, network, identity, inference, software, data, CI/CD) and optional AI use cases, then designs three target scenarios on the reference stack (full on-prem, hybrid, full Azure cloud) and renders one HTML document with the as-is, the three scenarios (diagrams, costs, pros and cons) and a synthesis.",
+  "version": "0.4.0",
+  "description": "TowardsChange architecture audit in the style of the reference deliverable: interviews the user layer by layer on the existing architecture (compute, network, identity, inference, software, data, CI/CD) and optional AI use cases, then designs the same three target scenarios every time (full on-prem with small models and the data pipeline on a local GPU server and big models in the cloud, hybrid with IT-built apps on-prem and vibe-coded apps in Azure, one spoke per department, full Azure cloud), each with an AI gateway for costs, rules and guardrails and an ontology layer between the data and the models, and renders a dossier of pages in the TowardsChange design system with the as-is, the three scenarios in nine sections (diagrams, costs, pros and cons) and a synthesis.",
   "author": {
     "name": "TowardsChange"
   },
-  "keywords": ["architecture", "audit", "target architecture", "architecture cible", "on-prem", "hybrid", "cloud", "azure", "ai platform", "towardschange"]
+  "keywords": ["architecture", "audit", "target architecture", "architecture cible", "on-prem", "hybrid", "cloud", "azure", "ai platform", "gpu", "towardschange"]
 }

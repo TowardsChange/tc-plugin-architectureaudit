@@ -282,7 +282,7 @@ export function layoutBoard(spec) {
     const w = c.w || gapW;
     R.groups.push([c.kind || 'hostline', Math.round(cx[i] - w / 2), Math.round(top), Math.round(w), Math.round(bot - top), c.label || '', c.icon || '', c.sub || '', c.id || c.label || 'column']);
   });
-  // red letters (weak points) and blue numbers (steps) sit on the top-left corner of their node
+  // red letters (weak points) and cyan numbers (steps) sit on the top-left corner of their node
   for (const [id, t, c] of R.marks) { const p = R.pos[id]; let k = 0; while (R.badges.some(b => b[0] === p[0] - 24 - k * 20 && b[1] === p[1] - 22)) k++; R.badges.push([p[0] - 24 - k * 20, p[1] - 22, t, c]); }
   const raw = {
     id: spec.id, aria: spec.aria, w: W, h: Math.ceil(h + 2 * MARGIN),

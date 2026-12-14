@@ -163,7 +163,7 @@ export function render(spec) {
     if (o.label) {
       let lx, ly, anc;
       if (o.lp) { [lx, ly] = o.lp; anc = o.la || 'middle'; }
-      else { const s = seg[li], mx = (s.a[0] + s.b[0]) / 2, my = (s.a[1] + s.b[1]) / 2; if (s.a[1] === s.b[1]) { lx = mx; ly = my - 6 - (lines(o.label).length - 1) * 12; anc = 'middle'; } else { lx = mx + 7; ly = my + 4; anc = 'start'; } }
+      else { const s = seg[li], mx = (s.a[0] + s.b[0]) / 2, my = (s.a[1] + s.b[1]) / 2; if (s.a[1] === s.b[1]) { lx = mx; ly = my - 6 - (lines(o.label).length - 1) * 12; anc = 'middle'; } else { const left = o.lside === 'l'; lx = mx + (left ? -7 : 7); ly = my + 4; anc = left ? 'end' : 'start'; } }
       lines(o.label).forEach((t, i) => { over.push(`<text class="el" x="${lx}" y="${ly + i * 12}" text-anchor="${anc}">${esc(t)}</text>`); tbox(geo, lx, ly + i * 12, t, 'el', anc, 'edge:' + (A.n ? A.n.id : '') + '>' + (B.n ? B.n.id : ''), 'edge'); });
     }
     if (o.step != null) {

@@ -42,12 +42,14 @@ Send this to the client before the workshops, or fill it during them. Answer wha
 - Providers and contracts (Azure OpenAI/Foundry, OpenAI, Google, Anthropic, Mistral, OpenRouter…):
 - Model types used (chat, embeddings, vision, speech, real-time voice, image, video):
 - AI gateway, budgets per app, monthly token spend:
+- Guardrails the security team requires (personal data, prompt hijacking, answer filtering):
 - Data that must never leave the company (contracts, HR, health, customers):
 - GPUs owned (model, memory, location, dev or prod):
 
 ## 6 · Software and apps
 - Stack per app (front end, back end, database):
-- Who builds the apps (developers, business vibe coders with Claude Code/Codex, vendors):
+- Who builds each app (Dev/IT team, or which business department in vibe coding, or a vendor):
+- Apps opened to internet users, and to whom:
 - App template or conventions:
 - Monitoring, logs, alerts:
 
@@ -55,6 +57,7 @@ Send this to the client before the workshops, or fill it during them. Answer wha
 - Master-data platform (Snowflake, Fabric, Databricks, BigQuery, warehouse, none):
 - Source systems feeding it (SAP, CRM, PIM, tills, e-commerce, HR…):
 - How apps get master data today:
+- Business domains and their data owners; terms with synonyms or several codes; key indicators and where they are defined (BI models, views):
 - App databases (shared or one per app, engine, size, replicas):
 - Files and media storage:
 - Backup tool, frequency, retention, last tested restore, RPO/RTO:
